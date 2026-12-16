@@ -1,0 +1,3838 @@
+[
+ {
+  "lead": "L001",
+  "time": "2026-03-04T21:16:29Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L001",
+  "time": "2026-03-05T02:17:29Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L002",
+  "time": "2026-02-17T04:31:00Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L002",
+  "time": "2026-02-17T09:32:00Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L003",
+  "time": "2026-02-12T18:58:04Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L003",
+  "time": "2026-02-12T23:59:04Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L004",
+  "time": "2026-02-20T01:47:27Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L004",
+  "time": "2026-02-20T06:48:27Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L005",
+  "time": "2026-03-03T07:47:19Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L005",
+  "time": "2026-03-03T12:48:19Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L006",
+  "time": "2026-02-21T04:10:07Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L006",
+  "time": "2026-02-21T09:11:07Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L007",
+  "time": "2026-02-16T06:45:22Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L007",
+  "time": "2026-02-16T11:46:22Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L008",
+  "time": "2026-02-19T04:46:04Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L008",
+  "time": "2026-02-19T09:47:04Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L009",
+  "time": "2026-03-02T20:21:37Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L009",
+  "time": "2026-03-03T01:22:37Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L010",
+  "time": "2026-03-06T14:46:16Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L010",
+  "time": "2026-03-06T19:47:16Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L011",
+  "time": "2026-03-04T03:57:08Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L011",
+  "time": "2026-03-04T08:58:08Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L012",
+  "time": "2026-02-11T02:12:46Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L012",
+  "time": "2026-02-11T07:13:46Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L013",
+  "time": "2026-02-19T00:40:16Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L013",
+  "time": "2026-02-19T05:41:16Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L014",
+  "time": "2026-02-12T11:27:01Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L014",
+  "time": "2026-02-12T16:28:01Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L015",
+  "time": "2026-02-26T13:38:25Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L015",
+  "time": "2026-02-26T18:39:25Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L016",
+  "time": "2026-02-12T02:45:05Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L016",
+  "time": "2026-02-12T07:46:05Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L017",
+  "time": "2026-02-25T09:45:59Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L017",
+  "time": "2026-02-25T14:46:59Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L018",
+  "time": "2026-02-09T12:41:31Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L018",
+  "time": "2026-02-09T17:42:31Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L019",
+  "time": "2026-02-10T16:00:36Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L019",
+  "time": "2026-02-10T21:01:36Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L020",
+  "time": "2026-02-13T08:26:48Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L020",
+  "time": "2026-02-13T13:27:48Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L021",
+  "time": "2026-02-19T18:58:40Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L021",
+  "time": "2026-02-19T23:59:40Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L022",
+  "time": "2026-03-02T07:50:23Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L022",
+  "time": "2026-03-02T12:51:23Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L023",
+  "time": "2026-02-23T02:19:08Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L023",
+  "time": "2026-02-23T07:20:08Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L024",
+  "time": "2026-03-03T14:46:18Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L024",
+  "time": "2026-03-03T19:47:18Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L025",
+  "time": "2026-03-03T16:25:48Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L025",
+  "time": "2026-03-03T21:26:48Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L026",
+  "time": "2026-02-26T11:53:40Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L026",
+  "time": "2026-02-26T16:54:40Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L027",
+  "time": "2026-03-04T14:35:31Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L027",
+  "time": "2026-03-04T19:36:31Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L028",
+  "time": "2026-02-16T11:48:18Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L028",
+  "time": "2026-02-16T16:49:18Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L029",
+  "time": "2026-02-27T08:55:41Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L029",
+  "time": "2026-02-27T13:56:41Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L030",
+  "time": "2026-03-01T07:08:04Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L030",
+  "time": "2026-03-01T12:09:04Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L031",
+  "time": "2026-03-06T03:33:29Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L031",
+  "time": "2026-03-06T08:34:29Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L032",
+  "time": "2026-03-05T20:51:01Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L032",
+  "time": "2026-03-06T01:52:01Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L033",
+  "time": "2026-03-06T10:18:12Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L033",
+  "time": "2026-03-06T15:19:12Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L034",
+  "time": "2026-03-06T09:43:51Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L034",
+  "time": "2026-03-06T14:44:51Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L035",
+  "time": "2026-02-24T22:16:20Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L035",
+  "time": "2026-02-25T03:17:20Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L036",
+  "time": "2026-02-19T15:18:37Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L036",
+  "time": "2026-02-19T20:19:37Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L037",
+  "time": "2026-02-22T15:43:19Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L037",
+  "time": "2026-02-22T20:44:19Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L038",
+  "time": "2026-02-23T16:01:14Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L038",
+  "time": "2026-02-23T21:02:14Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L039",
+  "time": "2026-02-14T22:28:53Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L039",
+  "time": "2026-02-15T03:29:53Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L040",
+  "time": "2026-02-23T01:23:48Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L040",
+  "time": "2026-02-23T06:24:48Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L041",
+  "time": "2026-02-22T11:45:22Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L041",
+  "time": "2026-02-22T16:46:22Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L042",
+  "time": "2026-02-15T00:23:30Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L042",
+  "time": "2026-02-15T05:24:30Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L043",
+  "time": "2026-02-23T20:27:56Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L043",
+  "time": "2026-02-24T01:28:56Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L044",
+  "time": "2026-03-04T21:57:50Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L044",
+  "time": "2026-03-05T02:58:50Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L045",
+  "time": "2026-02-27T12:25:25Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L045",
+  "time": "2026-02-27T17:26:25Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L046",
+  "time": "2026-02-15T20:09:15Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L046",
+  "time": "2026-02-16T01:10:15Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L047",
+  "time": "2026-03-07T08:13:40Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L047",
+  "time": "2026-03-07T13:14:40Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L048",
+  "time": "2026-02-19T01:45:07Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L048",
+  "time": "2026-02-19T06:46:07Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L049",
+  "time": "2026-03-03T21:39:59Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L049",
+  "time": "2026-03-04T02:40:59Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L050",
+  "time": "2026-02-27T05:32:07Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L050",
+  "time": "2026-02-27T10:33:07Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L051",
+  "time": "2026-02-23T00:17:44Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L051",
+  "time": "2026-02-23T05:18:44Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L052",
+  "time": "2026-03-06T21:41:59Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L052",
+  "time": "2026-03-07T02:42:59Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L053",
+  "time": "2026-03-02T08:32:24Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L053",
+  "time": "2026-03-02T13:33:24Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L054",
+  "time": "2026-02-13T22:52:15Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L054",
+  "time": "2026-02-14T03:53:15Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L055",
+  "time": "2026-02-24T23:14:39Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L055",
+  "time": "2026-02-25T04:15:39Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L056",
+  "time": "2026-03-05T03:01:45Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L056",
+  "time": "2026-03-05T08:02:45Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L057",
+  "time": "2026-02-23T02:20:43Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L057",
+  "time": "2026-02-23T07:21:43Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L058",
+  "time": "2026-02-19T10:44:41Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L058",
+  "time": "2026-02-19T15:45:41Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L059",
+  "time": "2026-02-21T22:11:33Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L059",
+  "time": "2026-02-22T03:12:33Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L060",
+  "time": "2026-02-13T18:32:15Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L060",
+  "time": "2026-02-13T23:33:15Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L061",
+  "time": "2026-02-14T05:27:15Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L061",
+  "time": "2026-02-14T10:28:15Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L062",
+  "time": "2026-03-05T16:37:11Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L062",
+  "time": "2026-03-05T21:38:11Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L063",
+  "time": "2026-02-09T15:19:51Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L063",
+  "time": "2026-02-09T20:20:51Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L064",
+  "time": "2026-02-17T05:23:12Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L064",
+  "time": "2026-02-17T10:24:12Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L065",
+  "time": "2026-02-21T20:11:04Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L065",
+  "time": "2026-02-22T01:11:04Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L065",
+  "time": "2026-02-22T01:12:04Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L066",
+  "time": "2026-02-09T15:02:40Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L066",
+  "time": "2026-02-09T20:02:40Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L066",
+  "time": "2026-02-09T20:03:40Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L067",
+  "time": "2026-02-19T05:25:57Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L067",
+  "time": "2026-02-19T10:25:57Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L067",
+  "time": "2026-02-19T10:26:57Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L068",
+  "time": "2026-02-11T20:22:25Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L068",
+  "time": "2026-02-12T01:22:25Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L068",
+  "time": "2026-02-12T01:23:25Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L069",
+  "time": "2026-03-05T17:18:54Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L069",
+  "time": "2026-03-05T22:18:54Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L069",
+  "time": "2026-03-05T22:19:54Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L070",
+  "time": "2026-02-20T12:18:05Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L070",
+  "time": "2026-02-20T17:18:05Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L070",
+  "time": "2026-02-20T17:19:05Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L071",
+  "time": "2026-02-22T17:51:49Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L071",
+  "time": "2026-02-22T22:51:49Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L071",
+  "time": "2026-02-22T22:52:49Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L072",
+  "time": "2026-02-24T09:39:49Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L072",
+  "time": "2026-02-24T14:39:49Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L072",
+  "time": "2026-02-24T14:40:49Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L073",
+  "time": "2026-03-02T15:41:47Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L073",
+  "time": "2026-03-02T20:41:47Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L073",
+  "time": "2026-03-02T20:42:47Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L074",
+  "time": "2026-02-10T01:54:29Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L074",
+  "time": "2026-02-10T06:54:29Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L074",
+  "time": "2026-02-10T06:55:29Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L075",
+  "time": "2026-03-02T16:17:38Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L075",
+  "time": "2026-03-02T21:17:38Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L075",
+  "time": "2026-03-02T21:18:38Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L076",
+  "time": "2026-03-07T17:58:19Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L076",
+  "time": "2026-03-07T22:58:19Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L076",
+  "time": "2026-03-07T22:59:19Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L077",
+  "time": "2026-02-19T04:00:20Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L077",
+  "time": "2026-02-19T09:00:20Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L077",
+  "time": "2026-02-19T09:01:20Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L078",
+  "time": "2026-02-11T15:54:35Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L078",
+  "time": "2026-02-11T20:54:35Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L078",
+  "time": "2026-02-11T20:55:35Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L079",
+  "time": "2026-02-13T19:23:54Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L079",
+  "time": "2026-02-14T00:23:54Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L079",
+  "time": "2026-02-14T00:24:54Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L080",
+  "time": "2026-02-11T17:41:58Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L080",
+  "time": "2026-02-11T22:41:58Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L080",
+  "time": "2026-02-11T22:42:58Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L081",
+  "time": "2026-02-23T05:01:58Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L081",
+  "time": "2026-02-23T10:01:58Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L081",
+  "time": "2026-02-23T10:02:58Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L082",
+  "time": "2026-02-26T12:59:44Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L082",
+  "time": "2026-02-26T17:59:44Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L082",
+  "time": "2026-02-26T18:00:44Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L083",
+  "time": "2026-03-04T15:16:58Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L083",
+  "time": "2026-03-04T20:16:58Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L083",
+  "time": "2026-03-04T20:17:58Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L084",
+  "time": "2026-02-27T22:41:46Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L084",
+  "time": "2026-02-28T03:41:46Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L084",
+  "time": "2026-02-28T03:42:46Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L085",
+  "time": "2026-03-04T19:47:28Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L085",
+  "time": "2026-03-05T00:47:28Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L085",
+  "time": "2026-03-05T00:48:28Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L086",
+  "time": "2026-02-24T10:20:51Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L086",
+  "time": "2026-02-24T15:20:51Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L086",
+  "time": "2026-02-24T15:21:51Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L087",
+  "time": "2026-02-22T21:32:34Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L087",
+  "time": "2026-02-23T02:32:34Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L087",
+  "time": "2026-02-23T02:33:34Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L088",
+  "time": "2026-02-26T04:27:41Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L088",
+  "time": "2026-02-26T09:27:41Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L088",
+  "time": "2026-02-26T09:28:41Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L089",
+  "time": "2026-03-07T05:12:02Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L089",
+  "time": "2026-03-07T10:12:02Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L089",
+  "time": "2026-03-07T10:13:02Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L090",
+  "time": "2026-03-02T13:23:35Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L090",
+  "time": "2026-03-02T18:23:35Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L090",
+  "time": "2026-03-02T18:24:35Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L091",
+  "time": "2026-03-07T04:25:16Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L091",
+  "time": "2026-03-07T09:25:16Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L091",
+  "time": "2026-03-07T09:26:16Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L092",
+  "time": "2026-03-07T03:33:54Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L092",
+  "time": "2026-03-07T08:33:54Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L092",
+  "time": "2026-03-07T08:34:54Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L093",
+  "time": "2026-02-08T19:36:55Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L093",
+  "time": "2026-02-09T00:36:55Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L093",
+  "time": "2026-02-09T00:37:55Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L094",
+  "time": "2026-02-13T06:26:00Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L094",
+  "time": "2026-02-13T11:26:00Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L094",
+  "time": "2026-02-13T11:27:00Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L095",
+  "time": "2026-03-02T15:27:40Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L095",
+  "time": "2026-03-02T20:27:40Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L095",
+  "time": "2026-03-02T20:28:40Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L096",
+  "time": "2026-03-03T05:20:32Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L096",
+  "time": "2026-03-03T10:20:32Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L096",
+  "time": "2026-03-03T10:21:32Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L097",
+  "time": "2026-02-11T21:18:28Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L097",
+  "time": "2026-02-12T02:18:28Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L097",
+  "time": "2026-02-12T02:19:28Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L098",
+  "time": "2026-02-23T03:38:04Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L098",
+  "time": "2026-02-23T08:38:04Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L098",
+  "time": "2026-02-23T08:39:04Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L099",
+  "time": "2026-03-05T11:32:41Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L099",
+  "time": "2026-03-05T16:32:41Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L099",
+  "time": "2026-03-05T16:33:41Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L100",
+  "time": "2026-03-01T23:56:18Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L100",
+  "time": "2026-03-02T04:56:18Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L100",
+  "time": "2026-03-02T04:57:18Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L101",
+  "time": "2026-03-04T19:04:58Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L101",
+  "time": "2026-03-05T00:04:58Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L101",
+  "time": "2026-03-05T00:05:58Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L102",
+  "time": "2026-03-03T23:58:38Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L102",
+  "time": "2026-03-04T04:58:38Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L102",
+  "time": "2026-03-04T04:59:38Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L103",
+  "time": "2026-02-16T17:40:05Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L103",
+  "time": "2026-02-16T22:40:05Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L103",
+  "time": "2026-02-16T22:41:05Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L104",
+  "time": "2026-02-27T12:14:39Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L104",
+  "time": "2026-02-27T17:14:39Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L104",
+  "time": "2026-02-27T17:15:39Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L105",
+  "time": "2026-02-11T22:05:14Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L105",
+  "time": "2026-02-12T03:05:14Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L105",
+  "time": "2026-02-12T03:06:14Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L106",
+  "time": "2026-02-20T10:28:27Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L106",
+  "time": "2026-02-20T15:28:27Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L106",
+  "time": "2026-02-20T15:29:27Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L107",
+  "time": "2026-02-19T20:06:46Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L107",
+  "time": "2026-02-20T01:06:46Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L107",
+  "time": "2026-02-20T01:07:46Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L108",
+  "time": "2026-02-10T19:54:57Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L108",
+  "time": "2026-02-11T00:54:57Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L108",
+  "time": "2026-02-11T00:55:57Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L109",
+  "time": "2026-02-26T07:34:27Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L109",
+  "time": "2026-02-26T12:34:27Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L109",
+  "time": "2026-02-26T12:35:27Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L110",
+  "time": "2026-02-23T12:50:48Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L110",
+  "time": "2026-02-23T17:50:48Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L110",
+  "time": "2026-02-23T17:51:48Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L111",
+  "time": "2026-02-28T08:19:06Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L111",
+  "time": "2026-02-28T13:19:06Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L111",
+  "time": "2026-02-28T13:20:06Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L112",
+  "time": "2026-02-14T11:36:03Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L112",
+  "time": "2026-02-14T16:36:03Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L112",
+  "time": "2026-02-14T16:37:03Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L113",
+  "time": "2026-03-04T02:01:41Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L113",
+  "time": "2026-03-04T07:01:41Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L113",
+  "time": "2026-03-04T07:02:41Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L114",
+  "time": "2026-02-17T01:27:27Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L114",
+  "time": "2026-02-17T06:27:27Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L114",
+  "time": "2026-02-17T06:28:27Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L115",
+  "time": "2026-02-19T21:25:18Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L115",
+  "time": "2026-02-20T02:25:18Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L115",
+  "time": "2026-02-20T02:26:18Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L116",
+  "time": "2026-02-10T04:02:03Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L116",
+  "time": "2026-02-10T09:02:03Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L116",
+  "time": "2026-02-10T09:03:03Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L117",
+  "time": "2026-03-05T23:41:28Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L117",
+  "time": "2026-03-06T04:41:28Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L117",
+  "time": "2026-03-06T04:42:28Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L118",
+  "time": "2026-02-17T10:29:50Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L118",
+  "time": "2026-02-17T15:29:50Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L118",
+  "time": "2026-02-17T15:30:50Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L119",
+  "time": "2026-03-07T18:01:42Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L119",
+  "time": "2026-03-07T23:01:42Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L119",
+  "time": "2026-03-07T23:02:42Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L120",
+  "time": "2026-02-25T12:12:37Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L120",
+  "time": "2026-02-25T17:12:37Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L120",
+  "time": "2026-02-25T17:13:37Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L121",
+  "time": "2026-03-05T09:50:39Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L121",
+  "time": "2026-03-05T14:50:39Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L121",
+  "time": "2026-03-05T14:51:39Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L122",
+  "time": "2026-03-02T11:33:10Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L122",
+  "time": "2026-03-02T16:33:10Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L122",
+  "time": "2026-03-02T16:34:10Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L123",
+  "time": "2026-03-03T21:00:08Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L123",
+  "time": "2026-03-04T02:00:08Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L123",
+  "time": "2026-03-04T02:01:08Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L124",
+  "time": "2026-03-03T06:04:06Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L124",
+  "time": "2026-03-03T11:04:06Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L124",
+  "time": "2026-03-03T11:05:06Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L125",
+  "time": "2026-02-27T20:44:45Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L125",
+  "time": "2026-02-28T01:44:45Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L125",
+  "time": "2026-02-28T01:45:45Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L126",
+  "time": "2026-02-18T19:09:43Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L126",
+  "time": "2026-02-19T00:09:43Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L126",
+  "time": "2026-02-19T00:10:43Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L127",
+  "time": "2026-03-05T04:49:36Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L127",
+  "time": "2026-03-05T09:49:36Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L127",
+  "time": "2026-03-05T09:50:36Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L128",
+  "time": "2026-02-09T13:03:53Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L128",
+  "time": "2026-02-09T18:03:53Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L128",
+  "time": "2026-02-09T18:04:53Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L129",
+  "time": "2026-02-24T18:23:24Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L129",
+  "time": "2026-02-24T23:23:24Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L129",
+  "time": "2026-02-24T23:24:24Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L130",
+  "time": "2026-02-16T10:28:28Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L130",
+  "time": "2026-02-16T15:28:28Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L130",
+  "time": "2026-02-16T15:29:28Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L131",
+  "time": "2026-03-06T17:28:55Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L131",
+  "time": "2026-03-06T22:28:55Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L131",
+  "time": "2026-03-06T22:29:55Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L132",
+  "time": "2026-02-24T13:20:10Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L132",
+  "time": "2026-02-24T18:20:10Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L132",
+  "time": "2026-02-24T18:21:10Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L133",
+  "time": "2026-03-04T21:06:34Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L133",
+  "time": "2026-03-05T02:06:34Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L133",
+  "time": "2026-03-05T02:07:34Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L134",
+  "time": "2026-03-03T04:43:55Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L134",
+  "time": "2026-03-03T09:43:55Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L134",
+  "time": "2026-03-03T09:44:55Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L135",
+  "time": "2026-02-18T02:45:23Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L135",
+  "time": "2026-02-18T07:45:23Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L135",
+  "time": "2026-02-18T07:46:23Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L136",
+  "time": "2026-03-06T17:37:40Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L136",
+  "time": "2026-03-06T22:37:40Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L136",
+  "time": "2026-03-06T22:38:40Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L137",
+  "time": "2026-02-18T16:15:44Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L137",
+  "time": "2026-02-18T21:15:44Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L137",
+  "time": "2026-02-18T21:16:44Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L138",
+  "time": "2026-02-27T12:37:01Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L138",
+  "time": "2026-02-27T17:37:01Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L138",
+  "time": "2026-02-27T17:38:01Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L139",
+  "time": "2026-02-28T02:52:42Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L139",
+  "time": "2026-02-28T07:52:42Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L139",
+  "time": "2026-02-28T07:53:42Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L140",
+  "time": "2026-02-15T07:28:11Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L140",
+  "time": "2026-02-15T12:28:11Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L140",
+  "time": "2026-02-15T12:29:11Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L141",
+  "time": "2026-02-17T00:38:46Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L141",
+  "time": "2026-02-17T05:38:46Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L141",
+  "time": "2026-02-17T05:39:46Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L142",
+  "time": "2026-02-18T10:36:27Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L142",
+  "time": "2026-02-18T15:36:27Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L142",
+  "time": "2026-02-18T15:37:27Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L143",
+  "time": "2026-02-14T03:21:46Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L143",
+  "time": "2026-02-14T08:21:46Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L143",
+  "time": "2026-02-14T08:22:46Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L144",
+  "time": "2026-02-21T03:27:01Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L144",
+  "time": "2026-02-21T08:27:01Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L144",
+  "time": "2026-02-21T08:28:01Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L145",
+  "time": "2026-02-15T03:49:35Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L145",
+  "time": "2026-02-15T08:49:35Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L145",
+  "time": "2026-02-15T08:50:35Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L146",
+  "time": "2026-03-06T05:29:59Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L146",
+  "time": "2026-03-06T10:29:59Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L146",
+  "time": "2026-03-06T10:30:59Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L147",
+  "time": "2026-02-27T23:10:54Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L147",
+  "time": "2026-02-28T04:10:54Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L147",
+  "time": "2026-02-28T04:11:54Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L148",
+  "time": "2026-02-09T18:36:08Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L148",
+  "time": "2026-02-09T23:36:08Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L148",
+  "time": "2026-02-09T23:37:08Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L149",
+  "time": "2026-02-26T14:46:49Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L149",
+  "time": "2026-02-26T19:46:49Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L149",
+  "time": "2026-02-26T19:47:49Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L150",
+  "time": "2026-02-20T05:09:15Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L150",
+  "time": "2026-02-20T10:09:15Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L150",
+  "time": "2026-02-20T10:10:15Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L151",
+  "time": "2026-03-06T15:01:27Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L151",
+  "time": "2026-03-06T20:01:27Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L151",
+  "time": "2026-03-06T20:02:27Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L152",
+  "time": "2026-02-12T18:29:23Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L152",
+  "time": "2026-02-12T23:29:23Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L152",
+  "time": "2026-02-12T23:30:23Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L153",
+  "time": "2026-02-25T09:34:57Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L153",
+  "time": "2026-02-25T14:34:57Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L153",
+  "time": "2026-02-25T14:35:57Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L154",
+  "time": "2026-03-01T10:09:08Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L154",
+  "time": "2026-03-01T15:09:08Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L154",
+  "time": "2026-03-01T15:10:08Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L155",
+  "time": "2026-02-20T01:44:33Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L155",
+  "time": "2026-02-20T06:44:33Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L155",
+  "time": "2026-02-20T06:45:33Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L156",
+  "time": "2026-02-17T06:22:48Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L156",
+  "time": "2026-02-17T11:22:48Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L156",
+  "time": "2026-02-17T11:23:48Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L157",
+  "time": "2026-03-06T06:10:17Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L157",
+  "time": "2026-03-06T11:10:17Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L157",
+  "time": "2026-03-06T11:11:17Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L158",
+  "time": "2026-02-23T02:48:54Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L158",
+  "time": "2026-02-23T07:48:54Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L158",
+  "time": "2026-02-23T07:49:54Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L159",
+  "time": "2026-02-19T05:04:59Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L159",
+  "time": "2026-02-19T10:04:59Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L159",
+  "time": "2026-02-19T10:05:59Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L160",
+  "time": "2026-02-18T04:53:03Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L160",
+  "time": "2026-02-18T09:53:03Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L160",
+  "time": "2026-02-18T09:54:03Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L161",
+  "time": "2026-03-05T02:06:43Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L161",
+  "time": "2026-03-05T07:06:43Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L161",
+  "time": "2026-03-05T07:07:43Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L162",
+  "time": "2026-03-06T05:26:04Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L162",
+  "time": "2026-03-06T10:26:04Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L162",
+  "time": "2026-03-06T10:27:04Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L163",
+  "time": "2026-02-17T04:22:53Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L163",
+  "time": "2026-02-17T09:22:53Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L163",
+  "time": "2026-02-17T09:23:53Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L164",
+  "time": "2026-02-23T11:42:05Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L164",
+  "time": "2026-02-23T16:42:05Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L164",
+  "time": "2026-02-23T16:43:05Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L165",
+  "time": "2026-03-05T07:19:53Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L165",
+  "time": "2026-03-05T12:19:53Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L165",
+  "time": "2026-03-05T12:20:53Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L166",
+  "time": "2026-03-02T15:23:30Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L166",
+  "time": "2026-03-02T20:23:30Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L166",
+  "time": "2026-03-02T20:24:30Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L167",
+  "time": "2026-02-13T14:53:03Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L167",
+  "time": "2026-02-13T19:53:03Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L167",
+  "time": "2026-02-13T19:54:03Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L168",
+  "time": "2026-02-13T18:36:01Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L168",
+  "time": "2026-02-13T23:36:01Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L168",
+  "time": "2026-02-13T23:37:01Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L169",
+  "time": "2026-02-24T07:22:53Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L169",
+  "time": "2026-02-24T12:22:53Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L169",
+  "time": "2026-02-24T12:23:53Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L170",
+  "time": "2026-02-16T04:16:47Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L170",
+  "time": "2026-02-16T09:16:47Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L170",
+  "time": "2026-02-16T09:17:47Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L171",
+  "time": "2026-02-11T21:10:19Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L171",
+  "time": "2026-02-12T02:10:19Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L171",
+  "time": "2026-02-12T02:11:19Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L172",
+  "time": "2026-02-25T04:11:50Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L172",
+  "time": "2026-02-25T09:11:50Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L172",
+  "time": "2026-02-25T09:12:50Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L173",
+  "time": "2026-02-13T17:50:31Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L173",
+  "time": "2026-02-13T22:50:31Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L173",
+  "time": "2026-02-13T22:51:31Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L174",
+  "time": "2026-03-05T14:29:23Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L174",
+  "time": "2026-03-05T19:29:23Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L174",
+  "time": "2026-03-05T19:30:23Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L175",
+  "time": "2026-02-14T18:21:59Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L175",
+  "time": "2026-02-14T23:21:59Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L175",
+  "time": "2026-02-14T23:22:59Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L176",
+  "time": "2026-02-18T11:47:08Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L176",
+  "time": "2026-02-18T16:47:08Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L176",
+  "time": "2026-02-18T16:48:08Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L177",
+  "time": "2026-02-12T01:00:57Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L177",
+  "time": "2026-02-12T06:00:57Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L177",
+  "time": "2026-02-12T06:01:57Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L178",
+  "time": "2026-03-05T20:54:55Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L178",
+  "time": "2026-03-06T01:54:55Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L178",
+  "time": "2026-03-06T01:55:55Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L179",
+  "time": "2026-02-10T15:37:26Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L179",
+  "time": "2026-02-10T20:37:26Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L179",
+  "time": "2026-02-10T20:38:26Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L180",
+  "time": "2026-02-10T06:36:34Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L180",
+  "time": "2026-02-10T11:36:34Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L180",
+  "time": "2026-02-10T11:37:34Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L181",
+  "time": "2026-03-04T23:38:59Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L181",
+  "time": "2026-03-05T04:38:59Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L181",
+  "time": "2026-03-05T04:39:59Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L182",
+  "time": "2026-02-12T06:07:30Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L182",
+  "time": "2026-02-12T11:07:30Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L182",
+  "time": "2026-02-12T11:08:30Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L183",
+  "time": "2026-02-21T14:09:54Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L183",
+  "time": "2026-02-21T19:09:54Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L183",
+  "time": "2026-02-21T19:10:54Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L184",
+  "time": "2026-03-02T11:46:38Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L184",
+  "time": "2026-03-02T16:46:38Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L184",
+  "time": "2026-03-02T16:47:38Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L185",
+  "time": "2026-03-04T05:39:30Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L185",
+  "time": "2026-03-04T10:39:30Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L185",
+  "time": "2026-03-04T10:40:30Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L186",
+  "time": "2026-02-10T10:03:57Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L186",
+  "time": "2026-02-10T15:03:57Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L186",
+  "time": "2026-02-10T15:04:57Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L187",
+  "time": "2026-03-04T20:31:03Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L187",
+  "time": "2026-03-05T01:31:03Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L187",
+  "time": "2026-03-05T01:32:03Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L188",
+  "time": "2026-02-27T21:40:22Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L188",
+  "time": "2026-02-28T02:40:22Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L188",
+  "time": "2026-02-28T02:41:22Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L189",
+  "time": "2026-03-03T10:14:32Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L189",
+  "time": "2026-03-03T15:14:32Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L189",
+  "time": "2026-03-03T15:15:32Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L190",
+  "time": "2026-02-19T01:37:43Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L190",
+  "time": "2026-02-19T06:37:43Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L190",
+  "time": "2026-02-19T06:38:43Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L191",
+  "time": "2026-02-23T23:22:53Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L191",
+  "time": "2026-02-24T04:22:53Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L191",
+  "time": "2026-02-24T04:23:53Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L192",
+  "time": "2026-02-24T22:31:47Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L192",
+  "time": "2026-02-25T03:31:47Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L192",
+  "time": "2026-02-25T03:32:47Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L193",
+  "time": "2026-02-26T03:28:02Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L193",
+  "time": "2026-02-26T08:28:02Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L193",
+  "time": "2026-02-26T08:29:02Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L194",
+  "time": "2026-02-28T21:31:20Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L194",
+  "time": "2026-03-01T02:31:20Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L194",
+  "time": "2026-03-01T02:32:20Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L195",
+  "time": "2026-03-04T14:17:04Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L195",
+  "time": "2026-03-04T19:17:04Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L195",
+  "time": "2026-03-04T19:18:04Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L196",
+  "time": "2026-02-12T03:52:50Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L196",
+  "time": "2026-02-12T08:52:50Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L196",
+  "time": "2026-02-12T08:53:50Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L197",
+  "time": "2026-03-05T02:42:00Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L197",
+  "time": "2026-03-05T07:42:00Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L197",
+  "time": "2026-03-05T07:43:00Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L198",
+  "time": "2026-02-22T07:18:34Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L198",
+  "time": "2026-02-22T12:18:34Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L198",
+  "time": "2026-02-22T12:19:34Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L199",
+  "time": "2026-02-14T12:20:41Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L199",
+  "time": "2026-02-14T17:20:41Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L199",
+  "time": "2026-02-14T17:21:41Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L200",
+  "time": "2026-02-15T07:09:56Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L200",
+  "time": "2026-02-15T12:09:56Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L200",
+  "time": "2026-02-15T12:10:56Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L034",
+  "time": "2026-03-06T09:43:51Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L057",
+  "time": "2026-02-23T02:20:43Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L142",
+  "time": "2026-02-18T10:36:27Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L137",
+  "time": "2026-02-18T21:15:44Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L109",
+  "time": "2026-02-26T12:34:27Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L162",
+  "time": "2026-03-06T10:26:04Z",
+  "channel": "email",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L080",
+  "time": "2026-02-11T17:41:58Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L114",
+  "time": "2026-02-17T06:27:27Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ },
+ {
+  "lead": "L126",
+  "time": "2026-02-19T00:10:43Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L155",
+  "time": "2026-02-20T06:45:33Z",
+  "channel": "sms",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L082",
+  "time": "2026-02-26T12:59:44Z",
+  "channel": "email",
+  "incoming": false,
+  "automatic": true
+ },
+ {
+  "lead": "L999",
+  "time": "2026-03-07T00:00:00Z",
+  "channel": "sms",
+  "incoming": true,
+  "automatic": false
+ }
+]

@@ -1,0 +1,6 @@
+{
+  "answer_within_hours": 24,
+  "look_again_after_days": 7,
+  "real_call_seconds": 60,
+  "human_senders": ["rep"]
+}

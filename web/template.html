@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Returned leads</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--ink:#17212b;--mut:#5a6876;--line:#d9dfe6}*{box-sizing:border-box;margin:0}
+body{background:#f6f8fa;color:var(--ink);font:400 15px/1.4 "Instrument Sans",system-ui,sans-serif;padding:28px 26px}main{max-width:900px;margin:auto}
+h1{font-size:25px;font-weight:600;letter-spacing:-.015em;line-height:1.2}.mut{color:var(--mut)}b{font-weight:600}
+.box{background:#fff;border:1px solid var(--line);border-radius:10px}
+.src{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:14px;margin-bottom:17px}.src span{white-space:nowrap;background:#fff;border:1px solid var(--line);border-radius:7px;padding:4px 10px}.src .f{background:#e8f0f9;border-color:#a9c6e6;color:#184b86;font-weight:500}.src i{color:#697682;font-style:normal}
+.k{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:13px 0}.k .box{padding:10px 16px}.k strong{display:block;font-size:28px;font-weight:600;line-height:1.2}
+.p{padding:13px 18px;margin-bottom:12px}.p h2{font-size:16.5px;font-weight:600}
+.lg{display:flex;flex-wrap:wrap;gap:2px 18px;font-size:14px;color:var(--mut);margin:3px 0 7px}.lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+.row{display:grid;grid-template-columns:172px 1fr;align-items:center;margin-top:6px}.st{display:flex;gap:2px;height:23px}.st div{display:flex;align-items:center;padding-left:8px;font-size:13.5px;font-weight:500;min-width:0}.st div:first-child{border-radius:4px 0 0 4px}.st div:last-child{border-radius:0 4px 4px 0}
+.active{background:#2a6ebb;color:#fff}.back_to_crm{background:#b9c9da}.no_answer{background:#e8994a}
+.rep{display:grid;grid-template-columns:172px 1fr 108px 112px;align-items:center;margin-top:5px}.rep>:nth-child(n+3){text-align:right;font-variant-numeric:tabular-nums}.tr{height:10px;background:#e6ebf0;border-radius:4px}.tr i{display:block;height:10px;border-radius:4px;background:#2a6ebb}
+footer{color:var(--mut);font-size:14px;margin-top:18px}
+@media(max-width:600px){.k{grid-template-columns:1fr}.row{grid-template-columns:1fr}.rep{grid-template-columns:60px 1fr 80px 70px}}
+</style></head><body><main id="main"></main>
+<script>
+const R = __REPORT__;
+const pct = (a, b) => Math.round(100 * a / b) + '%';
+const NAMES = { active: 'In active work', back_to_crm: 'Back to CRM, unresponsive', no_answer: 'No answer from sales' };
+const CHANNEL = { call: 'Called us', sms: 'Replied to SMS', email: 'Replied to email' };
+const stack = (label, g) => `<div class="row"><span>${label} <span class="mut">${g.total}</span></span><div class="st">${Object.keys(NAMES).filter(k => g[k]).map(k => `<div class="${k}" style="flex:${g[k]}" title="${NAMES[k]}: ${g[k]} of ${g.total}, ${pct(g[k], g.total)}">${g[k]}</div>`).join('')}</div></div>`;
+const legend = `<div class="lg">${Object.entries(NAMES).map(([k, n]) => `<span><i class="${k}"></i>${n}</span>`).join('')}</div>`;
+const worst = Math.max(...Object.values(R.by_rep).map(g => g.no_answer));
+const rep = ([name, g]) => `<div class="rep" title="Median time to answer: ${g.median_hours} h"><span>${name}</span><div class="tr"><i style="width:${pct(g.in_time, g.total)}"></i></div><span>${g.in_time} of ${g.total}</span><span>${g.no_answer === worst ? `<b>${worst}</b>` : g.no_answer}</span></div>`;
+const r = R.returned, hours = R.rules.answer_within_hours, days = R.rules.look_again_after_days;
+document.getElementById('main').innerHTML = `
+<div class="src"><span>Warehouse</span><span>HubSpot</span><span>Calls</span><span>SMS, email</span><i>connectors</i><i>→</i><span class="f">Shared rules + Claude</span><i>→</i><span class="f">Team report</span></div>
+<h1>Leads came back after CRM nurture. Did sales answer?</h1>
+<div class="k"><div class="box"><strong>${pct(r.in_time, r.total)}</strong><span class="mut">answered within ${hours} hours</span></div><div class="box"><strong>${r.median_hours} h</strong><span class="mut">median time to answer</span></div><div class="box"><strong>${pct(r.active, r.total)}</strong><span class="mut">still in work after ${days} days</span></div></div>
+<div class="box p"><h2>How they came back, and where they are after ${days} days</h2>${legend}${Object.keys(CHANNEL).filter(c => R.by_channel[c]).map(c => stack(CHANNEL[c], R.by_channel[c])).join('')}</div>
+<div class="box p"><h2>Returned leads by rep</h2><div class="rep mut" style="font-size:14px"><span></span><span>Answered within ${hours} hours</span><span></span><span>No answer</span></div>${Object.entries(R.by_rep).map(rep).join('')}</div>
+<div class="box p" style="margin-top:44px"><h2>For comparison: first call to a new lead</h2>${stack('New leads', R.new_leads)}</div>
+<div class="box p"><h2>Data checks before counting</h2><p class="mut" style="margin-top:4px">${Object.entries(R.checks).map(([k, v]) => `${v.toLocaleString('en-US')} ${k}`).join(' · ')}</p></div>
+<footer>Personal project. All data here is only an example. As of ${R.as_of}.</footer>`;
+</script></body></html>

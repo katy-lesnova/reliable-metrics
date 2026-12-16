@@ -1,0 +1,94 @@
+{
+ "as_of": "2026-03-16",
+ "rules": {
+  "answer_within_hours": 24,
+  "look_again_after_days": 7,
+  "real_call_seconds": 60,
+  "human_senders": [
+   "rep"
+  ]
+ },
+ "returned": {
+  "total": 200,
+  "in_time": 156,
+  "median_hours": 3.0,
+  "active": 104,
+  "back_to_crm": 66,
+  "no_answer": 30
+ },
+ "by_channel": {
+  "call": {
+   "total": 64,
+   "in_time": 55,
+   "median_hours": 1.7,
+   "active": 40,
+   "back_to_crm": 20,
+   "no_answer": 4
+  },
+  "sms": {
+   "total": 88,
+   "in_time": 64,
+   "median_hours": 5.8,
+   "active": 43,
+   "back_to_crm": 29,
+   "no_answer": 16
+  },
+  "email": {
+   "total": 48,
+   "in_time": 37,
+   "median_hours": 11.9,
+   "active": 21,
+   "back_to_crm": 17,
+   "no_answer": 10
+  }
+ },
+ "by_rep": {
+  "Rep A": {
+   "total": 56,
+   "in_time": 52,
+   "median_hours": 2.8,
+   "active": 34,
+   "back_to_crm": 20,
+   "no_answer": 2
+  },
+  "Rep B": {
+   "total": 54,
+   "in_time": 45,
+   "median_hours": 7.5,
+   "active": 31,
+   "back_to_crm": 18,
+   "no_answer": 5
+  },
+  "Rep C": {
+   "total": 50,
+   "in_time": 38,
+   "median_hours": 3.0,
+   "active": 23,
+   "back_to_crm": 19,
+   "no_answer": 8
+  },
+  "Rep D": {
+   "total": 40,
+   "in_time": 21,
+   "median_hours": 2.7,
+   "active": 16,
+   "back_to_crm": 9,
+   "no_answer": 15
+  }
+ },
+ "new_leads": {
+  "total": 200,
+  "in_time": 160,
+  "median_hours": 8.7,
+  "active": 120,
+  "back_to_crm": 40,
+  "no_answer": 40
+ },
+ "checks": {
+  "events": 1423,
+  "unknown leads": 1,
+  "repeated records": 11,
+  "automatic messages not counted as answers": 400,
+  "leads without an owner": 0
+ }
+}
